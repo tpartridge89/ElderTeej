@@ -15,7 +15,7 @@ Apocalypse
 Trade and Barter  
 Skyrim Save System Overhaul 3 (SSSO 3)  
 Lost Grimoire SSE  
-And SO much more! Check out the [full load order here](https://loadorderlibrary.com/lists/elderteej-3)!
+And SO much more! Check out the [full load order here](https://modlistgrimoire.com/modlists/elderteej)!
 
 **Requirements:**  
 This list requires Skyrim Special Edition with all Anniversary Edition content installed, as well as needing Creation Kit.  
