@@ -1,3 +1,15 @@
+1.1.1:  
+
+Added:  
+- The NG version bundled CC content- *not* the AE content or any of the free stuff you'd have to download manually
+
+Updated:  
+- Fallout 4 Community Shaders
+- LODs regenerated
+
+Fixed:  
+- Broken textures on Enclave Recon armors and power armors
+
 1.1.0:  
 
 Added:
