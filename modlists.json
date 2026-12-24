@@ -1,87 +1,5 @@
 [
   {
-    "title": "ElderTeej",
-    "description": "BFCO combat, every official LOTD display on Nexus, Vokord perk overhaul with vanilla skill leveling?\n\nThis is a power fantasy. You\u0027re the Dragonborn, kick some butt and fill that museum!",
-    "author": "tpartridge89",
-    "maintainers": [
-      "github/tpartridge89"
-    ],
-    "game": "skyrimspecialedition",
-    "official": false,
-    "tags": [
-      "Total Overhaul",
-      "Steam",
-      "Combat Overhaul",
-      "SFW"
-    ],
-    "nsfw": false,
-    "utility_list": false,
-    "image_contains_title": false,
-    "DisplayVersionOnlyInInstallerView": false,
-    "force_down": false,
-    "links": {
-      "image": "https://raw.githubusercontent.com/tpartridge89/ElderTeej/refs/heads/main/ElderTeej16x9.webp",
-      "readme": "https://github.com/tpartridge89/ElderTeej/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/ElderTeej.wabbajack_89211df5-a725-4a31-ae2a-176b7eaecc79",
-      "machineURL": "ElderTeej",
-      "discordURL": "https://discord.gg/r4YnyqGBBA",
-      "websiteURL": ""
-    },
-    "download_metadata": {
-      "Hash": "/G+Iw3nEvJA=",
-      "Size": 3237998704,
-      "NumberOfArchives": 2774,
-      "SizeOfArchives": 300769217440,
-      "NumberOfInstalledFiles": 478963,
-      "SizeOfInstalledFiles": 471011805279,
-      "TotalSize": 771781022719
-    },
-    "version": "3.6.6",
-    "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-01-19T14:45:26.1225929Z",
-    "repositoryName": ""
-  },
-  {
-    "title": "A Beautiful Commonwealth",
-    "description": "Boston is dirty, dangerous, and radioactive...\n\n...why not make it a little prettier?",
-    "author": "tpartridge89",
-    "maintainers": [
-      "github/tpartridge89"
-    ],
-    "game": "fallout4",
-    "official": false,
-    "tags": [
-      "DLC Required",
-      "Steam"
-    ],
-    "nsfw": false,
-    "utility_list": false,
-    "image_contains_title": false,
-    "DisplayVersionOnlyInInstallerView": false,
-    "force_down": false,
-    "links": {
-      "image": "https://raw.githubusercontent.com/tpartridge89/ElderTeej/89d0e4e56f2337f37589bc41434d6af372953d00/ABC%20main.png",
-      "readme": "https://github.com/tpartridge89/ElderTeej/blob/main/ABeautifulCommonwealthReadme.md",
-      "download": "https://authored-files.wabbajack.org/A Beautiful Commonwealth.wabbajack_3e382d85-da8c-4925-b341-14b4248955d6",
-      "machineURL": "ABC",
-      "discordURL": "https://discord.gg/r4YnyqGBBA",
-      "websiteURL": ""
-    },
-    "download_metadata": {
-      "Hash": "2r17aVUBYZo=",
-      "Size": 516204630,
-      "NumberOfArchives": 1289,
-      "SizeOfArchives": 122404626716,
-      "NumberOfInstalledFiles": 156380,
-      "SizeOfInstalledFiles": 147679935876,
-      "TotalSize": 270084562592
-    },
-    "version": "3.0.3",
-    "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2025-12-25T03:32:42.4197887Z",
-    "repositoryName": ""
-  },
-  {
     "title": "A Bountiful Commonwealth",
     "description": "The ElderTeej philosophy, but applied to Fallout!",
     "author": "tpartridge89",
@@ -102,25 +20,26 @@
     "DisplayVersionOnlyInInstallerView": false,
     "force_down": false,
     "links": {
-      "image": "https://raw.githubusercontent.com/tpartridge89/ElderTeej/refs/heads/main/ABouCmain.webp",
-      "readme": "https://github.com/tpartridge89/ElderTeej/blob/main/ABeautifulCommonwealthReadme.md",
-      "download": "https://authored-files.wabbajack.org/ABountifulCommonwealth.wabbajack_69401e70-9a86-4593-b0c3-05e81d96798a",
+      "image": "https://raw.githubusercontent.com/tpartridge89/ElderTeej/main/ABouC.webp",
+      "readme": "https://www.nexusmods.com/fallout4/mods/98039",
+      "download": "https://authored-files.wabbajack.org/ABountifulCommonwealth.wabbajack_32f7568c-b3df-4921-8836-7b0eae48db16",
       "machineURL": "ABouC",
       "discordURL": "https://discord.gg/r4YnyqGBBA",
-      "websiteURL": ""
+      "websiteURL": "",
+      "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "hVE1EaHbRS0=",
-      "Size": 647998699,
-      "NumberOfArchives": 1564,
-      "SizeOfArchives": 201599615515,
-      "NumberOfInstalledFiles": 189476,
-      "SizeOfInstalledFiles": 277381672576,
-      "TotalSize": 478981288091
+      "Hash": "w3MaekCDNvY=",
+      "Size": 585313045,
+      "NumberOfArchives": 940,
+      "SizeOfArchives": 234891756889,
+      "NumberOfInstalledFiles": 184509,
+      "SizeOfInstalledFiles": 319207301791,
+      "TotalSize": 554099058680
     },
-    "version": "1.0.0.2",
+    "version": "1.1.1",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2025-12-19T04:46:30.0174309Z",
+    "dateUpdated": "2026-11-16T05:41:31.3383743Z",
     "repositoryName": ""
   },
   {
@@ -146,23 +65,68 @@
     "links": {
       "image": "https://raw.githubusercontent.com/tpartridge89/ElderTeej/refs/heads/main/Dovahmeme%20splash.png",
       "readme": "https://github.com/tpartridge89/ElderTeej/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/Dovahmeme.wabbajack_1396f4e2-0735-4f3f-957d-3a3abd022c28",
+      "download": "https://authored-files.wabbajack.org/Dovahmeme.wabbajack_58dfbaf8-b677-4822-b8b9-bc95c0d46720",
       "machineURL": "Dovahmeme",
       "discordURL": "https://discord.gg/r4YnyqGBBA",
-      "websiteURL": ""
+      "websiteURL": "",
+      "nexusCollection": null
     },
     "download_metadata": {
-      "Hash": "5rI8KJ0RKLM=",
-      "Size": 990938814,
-      "NumberOfArchives": 1571,
-      "SizeOfArchives": 141588794777,
-      "NumberOfInstalledFiles": 205139,
-      "SizeOfInstalledFiles": 242854860954,
-      "TotalSize": 384443655731
+      "Hash": "RHXuVd/B/+4=",
+      "Size": 998697338,
+      "NumberOfArchives": 1660,
+      "SizeOfArchives": 150322090082,
+      "NumberOfInstalledFiles": 219590,
+      "SizeOfInstalledFiles": 259832991718,
+      "TotalSize": 410155081800
     },
-    "version": "0.69.0",
+    "version": "0.6969.0",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2025-12-29T21:24:00.3130598Z",
+    "dateUpdated": "2026-02-04T07:50:42.1860711Z",
+    "repositoryName": ""
+  },
+  {
+    "title": "ElderTeej",
+    "description": "BFCO combat, every official LOTD display on Nexus, Vokord perk overhaul with vanilla skill leveling?\n\nThis is a power fantasy. You\u0027re the Dragonborn, kick some butt and fill that museum!",
+    "author": "tpartridge89",
+    "maintainers": [
+      "github/tpartridge89"
+    ],
+    "game": "skyrimspecialedition",
+    "official": true,
+    "tags": [
+      "Total Overhaul",
+      "Steam",
+      "Combat Overhaul",
+      "SFW",
+      "Official"
+    ],
+    "nsfw": false,
+    "utility_list": false,
+    "image_contains_title": true,
+    "DisplayVersionOnlyInInstallerView": false,
+    "force_down": false,
+    "links": {
+      "image": "https://raw.githubusercontent.com/tpartridge89/ElderTeej/main/ElderTeejLogoNew.webp",
+      "readme": "https://github.com/crispyfires/ETJ/blob/main/README.md",
+      "download": "https://authored-files.wabbajack.org/ElderTeej.wabbajack_358fffbb-ac3b-4d30-b97f-91fa94bc5053",
+      "machineURL": "ETJ",
+      "discordURL": "https://discord.gg/r4YnyqGBBA",
+      "websiteURL": "",
+      "nexusCollection": null
+    },
+    "download_metadata": {
+      "Hash": "0kWS68gjYwQ=",
+      "Size": 4352679423,
+      "NumberOfArchives": 2938,
+      "SizeOfArchives": 264384465410,
+      "NumberOfInstalledFiles": 505671,
+      "SizeOfInstalledFiles": 509478738776,
+      "TotalSize": 773863204186
+    },
+    "version": "5.0.3.4",
+    "dateCreated": "1970-01-01T00:00:00Z",
+    "dateUpdated": "2026-08-28T00:34:01.0567584Z",
     "repositoryName": ""
   }
 ]

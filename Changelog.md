@@ -1,3 +1,853 @@
+5.0.2:  
+
+Added:  
+-LOD Refresh Bug Fix  
+
+Updated:  
+-Core Impact Framework (CIF)  
+-(SBF) State Behavior Framework  
+-GLEN-MORIL SE  
+-GLEN-MORIL - English Translation  
+-Mysticism - A Magic Overhaul  
+-NPC Spell Variance - Mysticism  
+-Snazzy Riften AIO  
+-JK's Understone Keep  
+-Snazzy Interiors Patch Collection  
+-Meshes Optimization Project  
+-Open Shaders  
+-ENB Extender and Helper Skyrim  
+-Silent Horizons 2 - Shader Core  
+-SkyPrompt  
+-Hearthfire Multiple Adoptions Expanded Patch Hub  
+-Witchy Wilderness switched to 1k version and density lowered to mod's default to see if this helps lower draw calls  
+
+Downgraded:  
+-My Precious...es - Multiple Rings SKSE (4.6 is broken)  
+
+Removed:  
+-LOD Unloading Bug Fix  
+
+Fixed:  
+-RB's Sand Snake Armor and Weapon not having built meshes  
+-WSU artifacts in Proudspire Manor    
+
+5.0.1:  
+
+Fixed:  
+-Nude female bodies changed back to nevernude, Astrid's nude body should also be gone  
+
+5.0.0:  
+
+Added:  
+-Enhanced Vanilla Trees SE  
+-Tomato's PBR Vanilla Trees  
+-Animated Forge Water  
+-Biodiversiteej - Arachnophobia Helper (located in Misc. Patches separator)  
+-Kanjs - Sigil Stone Animated  
+-Kanjs - Sigil of the Black Covenant  
+-Kanjs - The Watcher Series - Sword and GreatSword  
+-Halls of Order  
+-Texture Downscaler (has its own separator, optional)  
+
+Updated:  
+-Project Combat Event Fixes - Fix NPCs Stuck in Combat  
+-Tumbajamba's Snow Elven Arsenal  
+-Lucifer - Custom Fully Voiced Argonian Follower  
+-Open Shaders  
+-Particle Patch  
+-SkyPatcher  
+-Simple Offence Suppression MCM - Block Friendly Fire  
+-Simple Offence Suppression  
+-Become High King of Skyrim TNG  
+-Dark Apprentice (3BA SMP)  
+-Lost Grimoire SSE  
+-Lost Grimoire - Apocalypse Odin and Other Patches  
+-Smooth Terrain  
+-Snazzy Location Resources  
+-Snazzy Riften AIO  
+-Snazzy Interiors Patch Collection  
+-Community Shaders  
+-Skylighting - Community Shaders  
+-Terrain Variation - Community Shaders  
+-Sanguine Symphony - PBR  
+
+Removed:  
+-Dawnfire Azurite III ENB  
+-COTN Dawnstar Vanilla Textures  
+
+Fixed:  
+-LOD pop-in severely limited  
+-Bright tree billboards  
+-Turned off CRDW cache pop-up so users stop asking about it. It now defaults to not using the cache, but using the accelerated loading system. Should still be a lot quicker, but you can change the ini if you want  
+-Clipping Sinister 7 final chest  
+-Reported clipping issues  
+
+5.0 Beta 3:  
+
+Added:  
+-FLICK NG  
+-Wait Your Turn Redux  
+-Cached Recursive Directory Walk    
+-Effects 11 - Community Shaders  
+-ENB Extender and Helper  
+-Silent Horizons 2 - Shader Core  
+-Dawnfire Azurite III ENB  
+-Azurite Horizons ENB  
+-Nordlys ENB  
+-Fossil Mining Map Markers (SSE Port)  
+-Don't Eat Spell Tomes (API)  
+-Daedric Enigma - Dusk (and patches)  
+
+
+Updated:  
+-Core Impact Framework (CIF)  
+-Zero Bounty Hostility Fix  
+-Project Combat Event Fixes  
+-Hearthfire Multiple Adoptions Expanded  
+-Undeath - Classical Lichdom  
+-Siege at Icemoth  
+-Legacy of the Dragonborn Patches (Official)  
+-Legacy of the Dragonborn - The Curator's Companion  
+-Smooth Terrain  
+-Canidae - A Wolf Replacer - Realistic Wolves in Skyrim  
+-Canidae - A Wolf Replacer - Fluff AF Patch  
+-Open Shaders  
+-SIGMA - Magic animations - 1st person  
+-Children of the Green - A Bosmer NPC Overhaul  
+-Children of the First - An Altmer NPC Overhaul  
+-Children of the Ash - A Dunmer NPC Overhaul  
+-Sigils of Skill - Custom Skills Menu icons  
+-Quest Givers Have Icons Framework  
+-Vel'dun UI  
+-Spell Perk Item Distributor (SPID)  
+-Unofficial Skyrim Creation Club Content Patches  
+-Conversations Raise Speechcraft  
+-SkyPlace  
+-OCF Keywords for Kittytail's Magic  
+-NPC Spell Variance - Spell Variety AI  
+-No Grass In Objects  
+-Deadly Dragons  
+-Roastlawyer's Restored Whiterun Defences  
+-Immersive College of Winterhold Patch Collection  
+-Snozz's Resource Pack  
+-Water for ENB  
+-Community Shaders  
+-Skylighting - Community Shaders  
+-Sanguine Symphony  
+-New Creature Attack Animation - Riekling and Goblin  
+-SkyPrompt  
+-STB Widgets  
+
+Removed:  
+-Cloud Shadows - Community Shaders (moved to core CS)  
+-Mihail's Mimics  
+-Better Mihail's Mimics  
+
+Fixed:  
+-Flickering leeks  
+-Improperly patched Staff Enchanters  
+-Reported clipping/landscape issues  
+
+4.3.3:  
+
+Fixed:  
+-NPCs not having correct HPH head parts  
+-High Fantasy and Daedra Pack worldspace edit disabled versions switched to deleted versions  
+-Reported landscape issues  
+-Ebony Warrior not dropping LotD display armor  
+
+4.3.2:  
+
+Fixed:  
+-exterior tower at Widow's Watch Tower missing  
+-Babette looking weird as hell  
+-Varnius Junius broken headparts  
+-landscape issues reported  
+
+4.3.1:  
+
+Fixed:  
+-Forgot to enable a patch for a potentially broken leveled list  
+
+4.3.0:  
+
+Added:  
+-High Fantasy Pack- Mihail Monsters and Animals (SE-AE version)  
+-Mihail's High Fantasy Pack - No Worldspace and Cell Edits  
+-PBR and Xtudo optimized textures for the new Mihail's packs  
+-Biodiversiteej (a bespoke addition for world application of Mihail monsters)  
+-Female Hands Redone  
+
+Updated:  
+-Spell Perk Item Distributor (SPID)  
+-XEMI Utility  
+-PGPatcher  
+-VIGILANT SE  
+-VIGILANT - English Translation SE (Voiced)  
+-Lost Grimoire SSE  
+-Legacy of the Dragonborn - Followers Patch (Inigo-Auri-Kaidan-Xelzaz-Val Serano-Grandma Shirley-Remiel-Redcap)  
+-Snazzy Location Resources  
+-Snazzy Interiors Patch Collection  
+-JK's Raven Rock  
+-Community Shaders  
+-Hair Specular - Community Shaders  
+-Directional Movement Keys - DMK  
+-B612 - little asteroid of useful UI components  
+-Completionist Addons  
+-SkyPatcher  
+-Lucien - Immersive Fully Voiced Male Follower  
+-Alternate Perspective - Natural Learning Patch  
+
+
+Removed:  
+-Imps and Homonculus- Mihail Monsters and Animals (SE-AE version)  
+-Minotaurs - Mihail Monsters and Animals (SE-AE version) (''oblivion'')  
+-Splashes of Skyrim  
+
+Fixed:  
+-Broken textures on some Imperial dungeon doors  
+-Female Blades and Aegis of the Apocalypse armors  
+-Reported landscape issues  
+-Berserkersgangr Shaman weird body  
+
+4.2.6:  
+
+Downgraded:  
+-Haafstad and the Border of High Rock  
+
+Fixed:  
+-List is confirmed to boot after downgrade to Haafstad  
+
+4.2.5:  
+
+Added:  
+-Daedra Pack- Mihail Monsters and Animals (SE-AE)  
+-Mihail's Daedra Pack - No Worldspace and Cell Edits  
+-Jade's Rogue Daedra (Rogues n' Raiders - Mihail's Daedra Pack Integration Patch)  
+-Tomato's Solitude Remastered - PBR  
+
+Updated:  
+-powerofthree's Papyrus Extender  
+-Crash Logger SSE AE VR - PDB support  
+-Fish Plaque Fixes and Improvements  
+-I'm Walkin' Here NG Expanded - No Collision for Followers - Summons - Pets - Friendlies  
+-Hearthfire Multiple Adoptions Expanded  
+-Unslaad SE  
+-UNSLAAD - English Translation (Plus Voiced Addon)  
+-Haafstad and the Border of High Rock  
+-Heavy Armory - New Weapons  
+-Rare Curios - Bolts Expanded  
+-Growl - Werebeasts of Skyrim  
+-PBR Flora Overhaul  
+-Fluffworks - Tweaks and Expansion  
+-Fluffworks - Dismembering Framework Patch  
+-JK's Dark Brotherhood Sanctuaries  
+-Community Shaders  
+-Hair Specular - Community Shaders  
+-Screen Space Global Illumination (SSGI) - Community Shaders  
+-Skylighting - Community Shaders  
+-Terrain Blending - Community Shaders  
+-FSMP - Faster HDT-SMP  
+-Stances NG  
+-Children of Dawn's Beauty - A Resource for Certain Mods  
+-Children of the Wave - A Redguard NPC Overhaul  
+
+Removed:  
+-Tomato's PBR Solitude  
+-Glorious Doors of Skyrim and all patching  
+
+Fixed:  
+-Properly reported landscape issues  
+-Invisible alchemy lab in Riverside Lodge  
+-Broken lighting in Forgotten City  
+-Stances changing in-menu on controller (stance change input has been changed to LB+B, neutral stance is now RB+B)  
+
+
+4.2.3:  
+
+Added:  
+-SIGMA - Whip overhaul  
+-Vampire Clans and Bloodlines  
+
+Updated:  
+-BodySlide and Outfit Studio  
+-Crash Logger SSE AE VR - PDB support  
+-Activate Soul Gems for Recharging  
+-kryptopyr's Patch Hub  
+-Heavy Armory - New Weapons  
+-Twilight Princess Armor Mashup  
+-PBR Vigilant Armors  
+-Lucifer - Custom Fully Voiced Argonian Follower  
+-Apocalypse - Magic of Skyrim  
+-Legacy of the Dragonborn - Creation Club Patch Hub  
+-Legacy of the Dragonborn Patches (Official)  
+-Temper Replicas for Legacy of the Dragonborn  
+-Static Mesh Improvement Mod Improvement Mod  
+-Deadly Dragons  
+-Gesture Animation Remix (OAR)  
+-BFCO - Attack Behavior Framework (SSE AE VR)  
+-Directional Movement Keys - DMK  
+-Disable Turn Animation NG  
+-SIGMA - Sword animations - 1st person  
+-FSMP - Faster HDT-SMP  
+-Children of the Ash - A Dunmer NPC Overhaul  
+-Children of the Wave - A Redguard NPC Overhaul  
+
+Fixed:  
+-Broken textures on female leather armors  
+-Broken display pedastals in Elysium Estate  
+-GCoN not displaying correctly in the museum  
+
+4.2.2:  
+
+Added:  
+-Inquisitor HDT-SMP Armor  
+
+Fixed:  
+-Female nevernude body- accidentally selected underwear option  
+
+4.2.1:  
+
+Updated:  
+-State Behavior Framework  
+-SKSE Menu Framework  
+-PGPatcher  
+-BodySlide and Outfit Studio  
+-Project Combat Event Fixes  
+-monster race crash fix  
+-Take a Peek  
+-kryptopyr's Patch Hub  
+-Paarthurnax - Quest Expansion  
+-HDT-SMP Vanilla Armors  
+-Twilight Princess Armor Mashup  
+-Eimar's Edge PBR  
+-Growl - Werebeasts of Skyrim  
+-The Great Town of Karthwasten Patch Collection  
+-Roastlawyer's Restored Whiterun Defences  
+-Glorious Doors of Skyrim (GDOS) SE PBR  
+-Khajiit Has Tents  
+-Community Shaders  
+-Screen Space Global Illumination (SSGI) - Community Shaders  
+-Terrain Helper  
+-Upscaling - Community Shaders  
+-CS Light  
+-Directional Movement Keys - DMK  
+-SIGMA - Mace animations - 1st person  
+-SIGMA - Fisting animations - 1st person  
+-FSMP - Faster HDT-SMP  
+-Children of Dawn's Beauty - A Resource for Certain Mods  
+-Children of the Green - A Bosmer NPC Overhaul  
+-Children of the First - An Altmer NPC Overhaul  
+-Children of the Ash - A Dunmer NPC Overhaul  
+-Children of the Wave - A Redguard NPC Overhaul  
+-Completionist Addons  
+-Modex - A Mod Explorer Menu (AddItemMenu)  
+-CoMAP - Common Marker Addon Project  
+-Vel'dun UI  
+-Northern Roads - Patches Compendium  
+
+Hotkey Reminder has been updated to reflect Modern Controlmap bindings, controller setup has been clarified, remaining keybinds not tied in to Hotkey Reminder are below (pulled from [Modern Controlmap](https://www.nexusmods.com/skyrimspecialedition/mods/89649)):  
+
+- LB+Back: Wait  
+- LB+Start: Quicksave  
+- LB+D-Pad Left: Hotkey 3 (Favorites)  
+- LB+D-Pad Up: Hotkey 4 (Favorites)  
+- LB+D-Pad Right: Hotkey 5 (Favorites)  
+- LB+D-Pad Down: Hotkey 6 (Favorites)  
+
+- A+D-Pad Left: Quick Magic  
+- A+D-Pad Up: Quick Skills  
+- A+D-Pad Right: Quick Inventory  
+- A+D-Pad Down: Quick Map  
+
+- R3 (Hold): Switch Perspective  
+- R3 (Hold) + Left Stick: Change Camera Zoom in 3rd Person  
+
+
+4.2.0:  
+
+Added:  
+-Skyrim Skill Uncapper for SE and AE  
+-Character Menu SE  
+-Classic Classes and Birthsigns SSE (Reimagined)  
+-Velothi II - SE by Xtudo - Cmty Shaders Lanterns  
+-LOTD Unofficial Unslaad TCC Patch  
+-Pirates in the Desert - The Gray Cowl of Nocturnal  
+-The Remnants of Hammerfell - The Gray Cowl of Nocturnal  
+-More to do in Kirkmore  
+
+Updated:  
+-Icy Mesh Remaster - Ice Glaciers - LOD - other fixes  
+-Enhanced Rocks and Mountains - Fix and Addon  
+-Container Distribution Framework  
+-Heavy Armory - New Weapons  
+-SMP Vanilla Armors Fur  
+-KS Hairdos - HDT SMP (Physics)  
+-Stuck on Sleeper Fix - Exit Noble Bed Double 02  
+-Headhunter - Bounties Redone  
+-Legacy of the Dragonborn Patches (Official)  
+-Legacy of the Dragonborn SSE  
+-Glorious Doors of Skyrim (GDOS) SE PBR  
+-PBR Vigilant Armors  
+-SIGMA - Spear animations - 1st person  
+-Deadly Dragons  
+-Faster HDT-SMP  
+-SIGMA - Fisting animations - 1st person  
+-SkyParkour v3 - Procedural Parkour and Climbing Framework (SPPF)  
+-Children of the First - An Altmer NPC Overhaul  
+-Favor Quests Separated  
+-ISL Helper SKSE  
+-Why I Came to Skyrim - Origin Stories  
+-VioLens Compatibility Extension - Mod Creatures KillMove Compatible - SkyPatcher  
+-Growl - Werebeasts of Skyrim  
+-Canissa's Little Patch Emporium  
+-Fluffworks - Tweaks and Expansion  
+-The Handy Icon Collection Collective  
+-Alternate Perspective - Assorted Fixes and Patches  
+-Children of the Wave - A Redguard NPC Overhaul  
+-Miasma  
+
+
+
+4.1.4:  
+
+Updated:  
+-Lucifer - Custom Fully Voiced Argonian Follower  
+-No Grass In Objects  
+-Skyking Signs - Saints and Seducers Extended Cut  
+-Community Shaders  
+-Cloud Shadows - Community Shaders  
+-Upscaling - Community Shaders  
+-SigmaJelly - Katana animations - 1st person  
+-SIGMA - Spear animations - 1st person  
+-Northern Roads Patch Collection  
+
+Fixed:  
+-Messed up skyhud.txt for new Vel'dun features  
+-Messed up textures on Brusef Amelion set from Oblivion Artifacts  
+
+4.1.3:  
+
+Added:  
+-SIGMA - Fisting animations - 1st person  
+-ISL Helper SKSE  
+-Directional Movement Keys - DMK  
+-SigmaJelly - Katana animations - 1st person  
+-YASTM - Yet Another Soul Trap Manager  
+-Children of the Wave - A Redguard NPC Overhaul  
+-SIGMA - Spear animations - 1st person  
+
+Updated:  
+-State Behavior Framework  
+-Crash Logger SSE AE VR - PDB support  
+-Remiel-Custom Voiced Dwemer Specialist and Companion  
+-Lux CS  
+-Happy Little Trees - PBR  
+-The Great Town of Karthwasten Patch Collection  
+-Godsblood - An Ebony PBR Overhaul  
+-Community Shaders  
+-Cloud Shadows - Community Shaders  
+-Hair Specular - Community Shaders  
+-Screen Space Global Illumination (SSGI) - Community Shaders  
+-Sky Sync - Community Shaders  
+-Terrain Blending - Community Shaders  
+-Upscaling - Community Shaders  
+-Wetness Effects - Community Shaders  
+-SkyParkour v3 - Procedural Parkour and Climbing Framework (SPPF)  
+-BFCO - Attack Behavior Framework  
+-Children of Dawn's Beauty - A Resource for Certain Mods  
+-Children of the Green - A Bosmer NPC Overhaul  
+-Children of the First - An Altmer NPC Overhaul  
+-Children of the Ash - A Dunmer NPC Overhaul  
+-SkyUI  
+-DynDOLOD Resources SE 3  
+-DynDOLOD DLL NG  
+-Skylighting - Community Shaders  
+-Northern Roads - Patches Compendium  
+-Mfg Fix NG  
+-Wine Duchess - My patches SE by Xtudo  
+-Spell Perk Item Distributor (SPID)  
+-Heavy Armory - New Weapons  
+-Gore - A Companion Mod  
+-Serana Dialogue Add-On  
+-Icy Mesh Remaster - Ice Glaciers - LOD - other fixes  
+-Icy Cave Remaster  
+-Icy Cave Remaster - Ice Material Patch  
+-Light Placer  
+-Open Animation Replacer  
+-Open Animation Replacer - Math Plugin  
+-Disable Turn Animation NG  
+-SIGMA - Sword animations - 1st person  
+-Vel'dun UI  
+-Completionist - Skyrim Completion Tracker (NG)  
+-Completionist Addons  
+
+Removed:  
+-BFCO Universal Support  
+
+Fixed:  
+-Ran Completionist patcher on UI  
+-Identified landscape issues  
+-Missing textures on Akaviri armors  
+-Switched ACMoS and DynDOLOD to LOD level 16 to prevent LOD unloading bug in modded worldspaces  
+
+4.1.2:  
+
+Updated:  
+-SkyPatcher  
+-Assorted Behavior Fixes  
+-Auto Skeleton Patch - Universal Behaviour Runtime  
+-Crash Logger SSE AE VR - PDB support  
+-Dynamic Things Alternative - Base Object Swapper  
+-SIRENROOT - Deluge of Deceit  
+-Siege at Icemoth  
+-Heavy Armory - New Weapons  
+-Khajiit Will Follow - Custom Voiced Khajiit Follower Mod  
+-Lux CS  
+-Enhanced Rocks and Mountains - Complex Material and PBR  
+-Khajiit Has Tents  
+-Water for ENB  
+-SkyParkour v3 - Procedural Parkour and Climbing Framework (SPPF)  
+-Chocolate Poise - Elden Parry - Ordinator - ParryingRPG Tweaks and Integration  
+-SIGMA - Mace animations - 1st person  
+-SIGMA - Waraxe animations - 1st person  
+-SIGMA - Sword animations - 1st person  
+-SIGMA - Greatsword animations - 1st person  
+-SIGMA - Weapon Animations - Stances NG Patches  
+-Unlocked 1st Person Combat  
+-SIGMA - Magic animations - 1st person  
+-Children of Dawn's Beauty - A Resource for Certain Mods  
+-Children of the First - An Altmer NPC Overhaul  
+-MCM Helper  
+-Vel'dun UI  
+
+
+4.1.1:  
+
+Updated:  
+-SIGMA - Greatsword animations - 1st person  
+-SIGMA - Warhammer animations - 1st person  
+-SIGMA - Battleaxe animations - 1st person  
+-Everdamned - a new generation Vampirism overhaul  
+-Roastlawyer's Restored Whiterun Defences  
+-Glorious Doors of Skyrim (GDOS) SE PBR  
+-Faster HDT-SMP  
+-Canissa's little patch emporium  
+-SIGMA - Weapon Animations - Stances NG Patches  
+
+4.1.0:  
+
+Added:  
+-SIGMA - Dagger animations - 1st person  
+-Riverwood Has Walls - PBR  
+
+Updated:  
+-SIGMA - Sword animations - 1st person  
+-SIGMA - Weapon Animations - Stances NG Patches  
+-XEMI Utility  
+-Nyhus and the border of Cyrodiil  
+-Wine Duchess (3BA SMP)  
+-Wine Duchess - PBR  
+-Gore - A Companion Mod  
+-Everdamned - a new generation Vampirism overhaul  
+-Lux CS  
+-Whiterun 3D Stone Walls  
+-Vanilla Nights  
+-CS Light  
+-Vel'dun UI Patches  
+-BFCO  
+-SkyUI  
+-MCM Helper  
+-RaceMenu  
+-Helmet Toggle 2 - SMP Wind Fix  
+
+Fixed:  
+-Floating steward in Windhelm from Vigilant  
+
+4.0.4:  
+
+Added:  
+-Velothi II - SE by Xtudo - Camonna Tong Fixes  
+-Skeleton Auto-Patch  
+
+Updated:  
+-Creation Kit Platform Extended for Skyrim  
+-Pandora Behaviour Engine Plus  
+-Why I Came to Skyrim - Origin Stories  
+-Nyhus and the border of Cyrodiil  
+-Siege at Icemoth  
+-Gore - A Companion Mod  
+-Horsepower - Modernized Horse Riding  
+-JK's Solitude Outskirts Patch Collection  
+-JK's Tel Mithryn Patch Collection  
+-JK's Raven Rock Patch Collection  
+-FSMP - Faster HDT-SMP  
+-Better Argonian Horns  
+-Children of Dawn's Beauty - A Resource for Certain Mods  
+-Children of the Green - A Bosmer NPC Overhaul  
+-Children of the First - An Altmer NPC Overhaul  
+-Children of the Ash - A Dunmer NPC Overhaul  
+-Vel'dun UI  
+-Wildwood Echoes  
+
+Fixed:  
+-CompTag in UI (Completionist patching needed to be done)  
+-Controller not having a correct Stances config  
+
+
+4.0.3:  
+
+Added:  
+-Thunderbolt HD Lightning   
+-Arctic - Frost Effects Redux  
+-Melana the War Maiden - An Evolving Custom Voiced Follower  
+-Courageous - SerketHetyt's Melana Overhaul  
+-Vel'dun UI  
+-Vel'dun UI Patches  
+-Vel'dun UI Overhauls  
+-Automatic Patcher  
+
+
+Updated:  
+-Just Knock - DAK for Simply Knock  
+-Activate Soul Gems for Recharging  
+-Pandora Behaviour Engine Plus  
+-Why I Came to Skyrim - Origin Stories  
+-The Gray Cowl of Nocturnal - 10th anniversary  
+-Additional Clockwork  
+-Heavy Armory - New Weapons  
+-Assorted Mesh Fixes  
+-Happy Little Trees - PBR  
+-Horsepower - Modernized Horse Riding  
+-Roastlawyer's Restored Whiterun Defences  
+-TOCQE - Wintersun - Daedric Shrines Xtudo patch  
+-Azurite Weathers III  
+-Water for ENB  
+-Stances - NG  
+-B612 - little asteroid of useful UI components  
+-Modex - A Mod Explorer Menu (AddItemMenu)  
+-Faultier's PBR Skyrim AIO 2k  
+-Spell Perk Item Distributor  
+-KrittaKitty's Realistic Primitive Horse Breeds - Port Update Fluff  
+-Magic Organizer SKSE - Hide Spells Powers Active Effects  
+-SkyPatcher  
+-monster race crash fix  
+-No Grass In Objects  
+-Serana Dialogue Add-on  
+-CS Light  
+-Auto Input Switch  
+-Betalille's Hammerfell Quests Bundle - The Gray Cowl of Nocturnal  
+-Gore - A Companion Mod  
+-Legacy of the Dragonborn - Followers Patch  
+-Glorious Doors of Skyrim (GDOS) SE PBR  
+-Embers XD  
+-Chapter II - Jeremy Soule Inspired Music  
+-Gore - A Companion Mod  
+-FSMP - Faster HDT-SMP  
+
+Removed:  
+-Norden UI  
+-Vanaheimr - Northern Roads - Complex Material - PBR  
+
+Fixed:  
+-Known landscape issues  
+-No bandits spawning at Bannermist Tower  
+-Several floating ravens in Morthal  
+
+4.0.2:  
+
+Added:  
+-SIGMA - Archery animations - 1st person  
+-True Directional Movement Mounted Archery Fix  
+-Simplest Horses (and other mounts)  
+-HorsePower - Modernized Horse Riding (Total Riding Overhaul)  
+-RoastGorilla439's Patch Collection  
+-Tomato's Windhelm  
+-Whiterun 3D Stone Walls  
+-Rare Curios - Bolts Expanded  
+-Faster Transform - To Werewolf and VampireLord  
+-Faster Werewolf Transition Effect for Faster Transform (Re-upload)  
+-Disable Annoying Werewolf Killmove  
+-Earn Werewolf PerkPoint by Killing  
+
+Updated:  
+-State Behavior Framework  
+-SKSE Menu Framework  
+-Unofficial Skyrim Special Edition Patch - USSEP  
+-Alt-Tab Stuck Key Fix  
+-Ultimate Optimized Scripts Compilation  
+-Helmet Toggle 2  
+-Why I Came to Skyrim - Origin Stories  
+-VIGILANT - English Translation  
+-Glenmoril - English Translation  
+-Unslaad Voiced - English Addon  
+-Haafstad and the Border of High Rock  
+-Siege at Icemoth  
+-House of Horrors Quest Expansion - Wintersun patch  
+-Favor Quests Seperated - USSEP Patch  
+-Wild Witch Outfit - PBR  
+-Feris - Custom Voiced Rogue Follower  
+-AI Overhaul SSE  
+-Complete Replica Fixes NG  
+-Roastlawyer's Restored Whiterun Defences  
+-Daedric Shrines AIO - The Only Cure patch  
+-Godsblood Ebony PBR  
+-Tomato's PBR Farmhouses  
+-Embers XD PBR  
+-Tiny Light Placer Hub  
+-Gesture Animation Remix (OAR)  
+-Smart NPC Potions - Enemies Use Potions and Poisons  
+-Sekiro Combat S  
+-SIGMA - Battleaxe animations - 1st person  
+-SIGMA - Mace animations - 1st person  
+-SIGMA - Waraxe animations - 1st person  
+-SIGMA - Greatsword animations - 1st person  
+-SIGMA - Warhammer animations - 1st person  
+-Aurea Umbra - SerketHetyt's Taliesin Overhaul  
+-SmoothCam  
+-Line and Lure - Fishing Perks  
+-Modex - A Mod Explorer Menu (AddItemMenu)  
+-Predictable Persuasion  
+
+Removed:  
+-Spell Organizer - Hide Remove Delete Erase Forget Spells  
+-Shout Organizer - Hide Remove Delete Erase Forget Shouts  
+-Spell Organizer - Show in UI  
+-Why I Came to Skyrim - Select Your Own Quest (No longer needed with latest update)  
+-Diverse Fishing Gear - Base Object Swapper  
+-The Great City of Winterhold v4 - Vanilla Texture Paths  
+
+Fixed:  
+-Floating sewer entrance in Proudspire Manor  
+-Jehanna - Siege at Icemoth clipping  
+-"Quick Sneaking" perk has been removed entirely- this is something messed up in Vokord I tried to repair unsuccessfully  
+-Floating objects in Winterhold  
+-Mystic Condensers clipping in overhauled player homes (moved in one, disabled in 2 others)  
+-Exiting Underforge *should* put you outside door at normal height  
+-Incorrect biomes being used for fishing  
+
+Known Potential Issues:  
+-Some users report not being able to become Thane in several holds; these appear to be affected by Exiled Jarls Don't Require Favors, I am testing the master file to see if I can complete these quests or if a fix is needed  
+
+
+4.0.1:  
+
+Added:  
+-CBPC  
+-CBBE 3BBB  
+-HDT-SMP Armors Fur Shaders patches  
+-Godsblood - An Ebony PBR Overhaul  
+-Natural And Realistic Bodies - CBBE 3BA Bodyslide Presets  
+-Dovahnique's Diverse Dark Elf Lanterns (BOS - ENB Lights - High Poly) with CS Lights and PBR  
+
+Removed:  
+-Tony's Ebony PBR (Superseded)   
+-Wayward and Fleet Knight sets, these had brazenly NSFW options I missed  
+
+Updated:  
+-Highly Improved Male Body Overhaul -HIMBO-  
+-Lost Grimoire - Apocalypse Odin and Other Patches  
+-Roastlawyer's Restored Whiterun Defences  
+-BFCO - Attack Behavior Framework  
+-Modex - A Mod Explorer Menu (AddItemMenu)  
+
+Fixed:  
+-Identified landscape issues  
+
+4.0 Beta v2.2:  
+
+Added:  
+-All Thieves Guild Jobs Concurrently  
+-Hearthfire multiple adoptions  
+-Hearthfire Multiple Adoptions Expanded  
+-Heart-To-Heart - Conversations Among Family  
+-Improved Follower Dialogue - Lydia - INIGO  
+-Improved Follower Dialogue - Lydia and Lucien  
+-Marked Treasure SSE (NG)  
+-Auto Read Notes  
+-Informed Mail Delivery  
+-Spell Organizer - Hide Remove Delete Erase Forget Spells  
+-Shout Organizer - Hide Remove Delete Erase Forget Shouts  
+-Spell Organizer - Show in UI  
+-CC Fishing Gear Diversified - BOS  
+-Ash Pile Expiration - Special Edition  
+-Name Those Ash Piles  
+-Reusable Corpses for Necromancy - No Ash Piles  
+-Dynamic Activation Key - Addons Collection  
+-Legacy of the Dragonborn Collectors and Vendors  
+-Tony's Ebony PBR  
+
+Updated:  
+-DynDOLOD TexGen Fixes  
+-SIGMA - Sword animations - 1st person  
+-aTweaks and Utilities  
+-Feris - Custom Voiced Rogue Follower  
+-Odin - Skyrim Magic Overhaul  
+-Gesture Animation Remix (OAR)  
+-Fluffworks - Auto Patches  
+-Security Overhaul SKSE - Some More Locks  
+
+Fixed:  
+-Identified landscape issues  
+-Merchant chest for 3DNPC character poking out of stairs in Hjerim  
+-Daedric armor changed to different winning texture set  
+-Stances set to have neutral option (set to B by default)  
+-Added folder for controller dodge ini  
+
+4.0 Beta v2.1:  
+
+Finally going back to doing changelogs!  
+
+Added:  
+-Draugrs - New models and textures  
+-The Restless Dead  
+-Rogues 'n Raiders  
+-Stances NG  
+-ADXP I MCO - Desert Imperium Nordic Stances Pack  
+-Immersive Equipment Displays and some presets  
+-Training Alchemy Learns Effects  
+-BBQ Community Shader Preset (was told it should still work with Azurite so I'll keep it available, seemed too bright to me)  
+
+Updated:  
+-All Sigma 1st person animations with Stances support  
+-Growl  
+-B612 - my little asteroid of useful UI components  
+-Diverse NPC Movesets  
+-BFCO - Attack Behavior Framework (SSE AE VR)  
+-VioLens Compatibility Extension - Mod Creatures KillMove Compatible - SkyPatcher  
+-Mfg Fix NG  
+-Open Animation Replacer - Math Plugin  
+-Open Animation Replacer  
+-Creation Club Spell Knight Armor - Complex Material and PBR  
+-Creation Club Alternative Armors - Complex Material and PBR  
+-Cities of the North - Dawnstar Patch Collection  
+-Roastlawyer's Restored Whiterun Defences  
+-The Great Town of Karthwasten Patch Collection  
+-The Great Town of Ivarstead Patch Collection  
+-Lost Grimoire SSE  
+-Lost Grimoire - Apocalypse Odin and Other Patches  
+-Ahz Armors - Complex Material and PBR  
+-Legacy of Ysgramor - Complex Material and PBR  
+-Steel Plate Armors - PBR and Complex Material  
+-aTweaks and Utilities  
+-Persistent Favorites  
+-Unofficial Skyrim Special Edition Patch - USSEP  
+-PGPatcher  
+-SSE Engine Fixes (skse64 plugin)  
+-Faultier's WIP Armors and Clothing  
+-Growl  
+
+Removed:  
+-MCO I BFCO ER LightGreatswords Complete (1hm 2hm dw)  
+-Eivor - ADXP I MCO Sprint Attacks  
+-MCO I BFCO Eskyrim's Sprint Attacks  
+-ADXP I MCO I BFCO Elden Rim Dual Wield moveset collection  
+
+Fixed:  
+-All reported landscape issues  
+-Just Simply Knock not working  
+
+
 3.6.6:  
 
 Fixed:  
