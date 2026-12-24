@@ -130,12 +130,9 @@ The list has a few major changes to combat to be aware of:
 
 ### BodySlide and Modified Bodies  
 
-The list includes [CBBE 3BBB](https://www.nexusmods.com/skyrimspecialedition/mods/30174) and [HIMBO](https://www.nexusmods.com/skyrimspecialedition/mods/46311) to change the bodies in-game and [OBody Next Generation](https://www.nexusmods.com/skyrimspecialedition/mods/77016) (mod pages are NSFW- be warned) to distribute the different preset bodies throughout Skyrim. There is also a SFW profile as well with nevernude bodies as the default; simply select the Nevernude Default profile:  
+The list includes [CBBE 3BBB](https://www.nexusmods.com/skyrimspecialedition/mods/30174) and [HIMBO](https://www.nexusmods.com/skyrimspecialedition/mods/46311) to change the bodies in-game.  
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/7eade1af-a5b0-4a3d-a0f2-d10874c79908" />  
-Please note: **DO NOT** disable the non-Nevernude Bodyslide outputs, the Nevernude Outputs are **only** the updated nude bodies, so the other outputs are needed for the outfits to work.   
-
-I recommend using the Group Manager function to load my pre-made groups and add your outfits to them in the interest of running the tool easier/more efficient in the future:  
+If you're going to change anything, I recommend using the Group Manager function to load my pre-made groups and add your outfits to them in the interest of running the tool easier/more efficient in the future:  
 
 <img width="1299" height="695" alt="image" src="https://github.com/user-attachments/assets/ef831c70-e0b9-4f5b-8358-fc195f66f3ee" />  
 
@@ -143,11 +140,10 @@ Hit "Browse," then load "ElderTeej.xml" and you should have 2 groups, Female and
 
 <img width="786" height="493" alt="image" src="https://github.com/user-attachments/assets/5ab71e74-dd1b-4781-8f09-8b7be9a83317" />  
 
-Do not forget to choose the appropriate Bodyslide Outputs folder for the gender you are generating, as I have them separated.  
 
 If you wish to change the body physics, the 3BBB installer has options for lighter physics, simply right-click the mod and hit re-install; for male bodies, you will need to update Bodyslide files.  
 
-Additionally, if you add new CBBE or HIMBO outfits, you will need to update the outputs. Once again, there are separate Bodyslide outputs for male bodies and female bodies in the list; you will need to update the output folders accordingly. [The Bodyslide mod page](https://www.nexusmods.com/skyrimspecialedition/mods/201) has usage instructions for the tool.  
+Additionally, if you add new CBBE or HIMBO outfits, you will need to update the outputs. [The Bodyslide mod page](https://www.nexusmods.com/skyrimspecialedition/mods/201) has usage instructions for the tool.  
 
 
 ### Handy Crafting and Spells  
@@ -214,8 +210,6 @@ If you find landscape holes/seams or find floating/clipping/broken static items,
 
 There are a few options to improve performance on the list:  
 
-- Install the performance LODs [from the Nexus page](https://www.nexusmods.com/skyrimspecialedition/mods/154704). Place these below the standard DynDOLOD Outputs in the left pane, then enable them and disable the old ones.  
-
 - The list has the most up-to-date [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230); the .toml file can be edited to enable/disable tweaks and memory fixes based on your PC. That file can be found in the below folder:  
 
   <img width="1875" height="1078" alt="image" src="https://github.com/user-attachments/assets/d52e1622-2d3a-4773-952a-4032408f6feb" />  
@@ -225,7 +219,7 @@ There are a few options to improve performance on the list:
   <img width="1875" height="1078" alt="image" src="https://github.com/user-attachments/assets/a2647972-1d56-4ee5-9be0-40173b16fbfc" />  
   
 
-- [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557) is also included with the list if you want to use it to knock down VRAM usage from the textures the list uses. I highly recommend re-running all outputs AFTER Synthesis if you use VRAMr.
+- [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557) if you want to use it to knock down VRAM usage from the textures the list uses. I highly recommend re-running all outputs AFTER Synthesis if you use VRAMr.
 
 
 ### Re-Running Outputs  
@@ -233,22 +227,5 @@ There are a few options to improve performance on the list:
 You may need to re-run outputs from time-to-time: broken install, rule 11 additions, maybe you've got a better rig than me and want better DynDOLOD outputs. Our friends at The Modding Bordello [have put together a comprehensive guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Tool-Running-Guide) that they've kindly allowed us permission to link to that breaks down all of the tools you may need to mess with. I always recommend keeping the outputs in the order shown below:  
 
 <img width="454" height="370" alt="image" src="https://github.com/user-attachments/assets/d002f175-3855-4f16-83e9-a1eb069eea2c" />  
-
-Additionally, if you re-run Synthesis, you may need to re-forward changes from the ElderTeej Master Patch into Synthesis to maintain landscape fixes the team has already identified and fixed.  
-
-You will need to open xEdit:  
-<img width="2560" height="1400" alt="image" src="https://github.com/user-attachments/assets/37547c88-20d0-44f0-8438-718a3991dcfa" />  
-
-Hit Ok on the Plugin Selection screen, then make sure not to select anything on the Mod Groups screen. Scroll down to the ElderTeej Master Patch (all the way toward the bottom) and expand it to get into the Worldspaces, as pictured:  
-
-<img width="2092" height="1150" alt="image" src="https://github.com/user-attachments/assets/6c4c38dd-4d8e-491f-acd5-a253943cf501" />  
-
-
-From here, you can expand every worldspace edit in the patch; you are looking for the "Landscape" entry to look like below:  
-
-<img width="2092" height="1150" alt="image" src="https://github.com/user-attachments/assets/2f7e228d-cbd2-459b-a841-f7cbadc47bda" />  
-
-
-If the word "Landscape" is red, you will need to drag the column that says "ElderTeej Master Patch.esp" at the top over the column that says "Synthesis.esp." Once you have confirmed that all landscape edits from the master patch are the winning values, exit xEdit and save when prompted. This process is applicable for **any** time you run Synthesis.  
 
 

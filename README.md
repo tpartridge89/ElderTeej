@@ -15,7 +15,7 @@ Apocalypse
 Trade and Barter  
 Skyrim Save System Overhaul 3 (SSSO 3)  
 Lost Grimoire SSE  
-And SO much more! Check out the [full load order here](https://loadorderlibrary.com/lists/elderteej-3)!
+And SO much more! Check out the [full load order here](https://modlistgrimoire.com/modlists/elderteej)!
 
 **Requirements:**  
 This list requires Skyrim Special Edition with all Anniversary Edition content installed, as well as needing Creation Kit.  
@@ -26,7 +26,8 @@ As far as technical requirements: I recommend at least 32 GB of RAM for modded S
 - Ensure your Skyrim install is clean and up to date. This generally means deleting all vanilla Skyrim files and reinstalling through the "verify game files" option in Steam. Ensure you do this for Creation Kit as well.    
 - Make sure all Visual C++ Redistributables and .NET frameworks are up to date.  
 - Set a 40 GB page file   
-- Run both Skyrim and Creation Kit from Steam. If you haven't downloaded the AE Creation Club files yet, you will need to do so when running Skyrim.  
+- Run both Skyrim and Creation Kit from Steam. If you haven't downloaded the AE Creation Club files yet, you will need to do so when running Skyrim.
+- Delete contentcatalog.txt from your Skyrim Special Edition folder in your Local Appdata. (Access this by hitting Windows+R and enter "%localappdata%"). You WILL crash during shader compilation if you don't do this.  
 
 **Post-install:**  
 - When launching, ensure you have "ElderTeej" selected in the upper right-hand corner.  
@@ -41,6 +42,7 @@ DEL for SKSE Menu Framework menu
 END for Community Shaders menu  
 PGDN for Modex  
 F11 for Hotkey Reminder  
+C to inspect items
 
 **Important notes:**  
 - Upscaling for Community Shaders is included in the list, feel free to deactivate it if you do not want it running or experience ghosting/artifacting.  
